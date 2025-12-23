@@ -1,0 +1,9 @@
+<div class="recent-activity">
+    <h2>Recent Activity</h2>
+    <ul>
+    <li *ngFor="let item of activities">
+        <span class="time">{{ item.time }}</span>
+        <span class="desc">{{ item.description }}</span>
+    </li>
+    </ul>
+</div>

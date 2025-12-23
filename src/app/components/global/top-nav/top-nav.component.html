@@ -1,0 +1,17 @@
+<header class="navbar">
+  <button class="toggle-btn" (click)="toggleSidebar()">☰</button>
+
+  <input type="text" placeholder="Search...">
+
+  <div class="nav-actions">
+    <span class="icon" (click)="onNotificationsClick()">🔔</span>
+
+    <div class="user-dropdown" (click)="toggleDropdown()">
+      <span class="icon">👤</span>
+      <div class="dropdown-content" *ngIf="dropdownOpen">
+        <a routerLink="/profile">Profile</a>
+        <a (click)="logout()">Logout</a>
+      </div>
+    </div>
+  </div>
+</header>

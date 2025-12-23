@@ -1,0 +1,52 @@
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.stats-grid {
+  display: grid;
+  margin-top: 8px;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 16px;
+  .stat:not(:last-child) {
+    border-right: 1px solid lightgray;
+  }
+  .stat {
+    text-align: center;
+    .count {
+      color: #000;
+      font-size: 24px;
+      font-weight: bold;
+    }
+  }
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 16px;
+}
+
+@media (max-width: 768px) {
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.performance-chart {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+
+  h2 {
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+    font-weight: bold;
+  }
+
+  canvas {
+    width: 100% !important;
+    height: 300px !important;
+  }
+}

@@ -1,0 +1,40 @@
+.employee-table {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+
+  h2 {
+    margin-bottom: 1rem;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+
+    th, td {
+      padding: 0.75rem;
+      text-align: left;
+      border-bottom: 1px solid #ddd;
+      cursor: pointer;
+    }
+
+    th {
+      background: #f4f4f4;
+      font-weight: bold;
+    }
+
+    tr:hover {
+      background: #f9f9f9;
+    }
+
+    span.active {
+      color: green;
+      font-weight: bold;
+    }
+
+    span.on-leave {
+      color: orange;
+      font-weight: bold;
+    }
+  }
+}
